@@ -2,6 +2,8 @@
 
 Site institucional de uma parrilla argentina com duas casas, feito em Next.js. **A Maria Mangal Parrilla é um restaurante fictício**: nomes, cidades, endereços, telefones e avaliações são inventados. O projeto serve de modelo para sites de restaurantes.
 
+[Abrir a demonstração](https://maria-e-jose-site.vercel.app/)
+
 ## Rodar
 
 ```bash
@@ -31,7 +33,7 @@ node scripts/webp.mjs   # gera public/img/<foto>-<largura>.webp
 node scripts/blur.mjs   # gera lib/blur.ts (prévia borrada)
 ```
 
-Todas as fotos vêm do [Pexels](https://www.pexels.com/license/) (uso gratuito, inclusive comercial). Créditos e links em `CREDITOS-FOTOS.md`.
+Todas as fotos vêm do [Pexels](https://www.pexels.com/license/) (uso gratuito, inclusive comercial). Créditos e links em [CREDITOS-FOTOS.md](CREDITOS-FOTOS.md).
 
 ## Marca
 
@@ -46,3 +48,7 @@ Todas as fotos vêm do [Pexels](https://www.pexels.com/license/) (uso gratuito, 
 - `components/`: topo e menu, abertura com fotos que trocam a cada 6s, mosaico com ampliação, horários com o dia de hoje (fuso de São Paulo), formulário de reserva que abre o WhatsApp da casa escolhida, animações de entrada
 
 Design e desenvolvimento: [Miguel Angelo](https://miguelrsant.com.br) · [Instagram @miguelrsant](https://www.instagram.com/miguelrsant/).
+
+## Licença
+
+O código original deste projeto está disponível sob a [licença MIT](LICENSE). As fotos seguem a [licença Pexels](https://www.pexels.com/license/). A identidade visual e os recursos de terceiros conservam seus próprios termos.
